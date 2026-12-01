@@ -221,7 +221,7 @@ table.main-table{
   width:100%;
   border-collapse:separate;
   border-spacing:0;
-  min-width:1660px;
+  min-width:1760px;
   table-layout:fixed;
 }
 
@@ -231,21 +231,21 @@ col.c-brand  {width:72px}
 col.c-model  {width:155px}
 col.c-pn     {width:96px}
 col.c-class  {width:54px}
-col.c-susp   {width:140px}
+col.c-susp   {width:175px}
 col.c-stroke {width:62px}
 col.c-weight {width:76px}
-col.c-sip    {width:62px}
+col.c-sip    {width:74px}
 col.c-width  {width:64px}
-col.c-slide  {width:64px}
-col.c-height {width:74px}
-col.c-heat   {width:64px}
-col.c-vent   {width:60px}
+col.c-slide  {width:74px}
+col.c-height {width:82px}
+col.c-heat   {width:68px}
+col.c-vent   {width:66px}
 col.c-lumbar {width:86px}
-col.c-arm    {width:76px}
-col.c-head   {width:76px}
-col.c-swivel {width:72px}
-col.c-sensor {width:66px}
-col.c-mfal   {width:66px}
+col.c-arm    {width:92px}
+col.c-head   {width:96px}
+col.c-swivel {width:74px}
+col.c-sensor {width:82px}
+col.c-mfal   {width:92px}
 col.c-seg    {width:88px}
 
 table.main-table thead th{
@@ -694,15 +694,15 @@ table.ct tr.diff td.lbl{color:var(--text)}
       <button class="btn" data-val="Базовий" onclick="setFilter('seg','Базовий',this)">Базовий</button>
       <button class="btn" data-val="Середній" onclick="setFilter('seg','Середній',this)">Середній</button>
       <button class="btn" data-val="Преміум" onclick="setFilter('seg','Преміум',this)">Преміум</button>
-      <button class="btn" data-val="High-end" onclick="setFilter('seg','High-end',this)">High-end</button>
+      <button class="btn" data-val="Топ-клас" onclick="setFilter('seg','Топ-клас',this)">Топ-клас</button>
     </div>
 
     <div class="ctrl-group" id="grpOpts">
       <span class="ctrl-label">Опції:</span>
       <button class="btn" data-opt="heat" onclick="toggleOptFilter('heat',this)">Підігрів</button>
-      <button class="btn" data-opt="vent" onclick="toggleOptFilter('vent',this)">Вент.</button>
+      <button class="btn" data-opt="vent" onclick="toggleOptFilter('vent',this)">Вентиляція</button>
       <button class="btn" data-opt="swivel" onclick="toggleOptFilter('swivel',this)">Поворот</button>
-      <button class="btn" data-opt="mfal" onclick="toggleOptFilter('mfal',this)">MFAL</button>
+      <button class="btn" data-opt="mfal" onclick="toggleOptFilter('mfal',this)" title="Кронштейн мультифункціонального підлокітника / джойстика (MFAL)">Кроншт. джойст.</button>
     </div>
 
     <div class="ctrl-group">
@@ -765,18 +765,18 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <th>Тип підвіски</th>
         <th class="num-col sortable" data-sort="stroke" onclick="toggleSort('stroke')" title="Хід підвіски, мм">Хід <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
         <th class="num-col sortable" data-sort="weight" onclick="toggleSort('weight')" title="Макс. вага оператора, кг">Вага <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">кг</span></th>
-        <th class="num-col sortable" data-sort="sip" onclick="toggleSort('sip')" title="Seat Index Point, мм">SIP <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
+        <th class="num-col sortable" data-sort="sip" onclick="toggleSort('sip')" title="Контрольна точка сидіння (Seat Index Point), мм">Точка SIP <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
         <th class="num-col sortable" data-sort="width" onclick="toggleSort('width')" title="Ширина подушки, мм">Шир. <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
-        <th class="num-col sortable" data-sort="slide" onclick="toggleSort('slide')" title="Поздовжній хід fore/aft, мм">Слайд <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
+        <th class="num-col sortable" data-sort="slide" onclick="toggleSort('slide')" title="Поздовжнє регулювання вперед/назад, мм">Позд. хід <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
         <th class="num-col sortable" data-sort="height" onclick="toggleSort('height')" title="Регулювання висоти, мм">Висота <span class="sort-ind">↕</span><br><span style="font-weight:400;font-size:9px">мм</span></th>
         <th class="ico-col" title="Підігрів сидіння">Підігрів</th>
         <th class="ico-col" title="Вентиляція / кліматизація">Вент.</th>
-        <th class="ico-col" title="Поперекова підтримка">Lumbar</th>
+        <th class="ico-col" title="Поперекова підтримка спини (Lumbar)">Поперек</th>
         <th class="ico-col" title="Підлокітники">Підлок.</th>
-        <th class="ico-col" title="Підголівник">Підгол.</th>
-        <th class="ico-col" title="Кут повороту">Поворот</th>
+        <th class="ico-col" title="Підголівник / подовження спинки">Підгол.</th>
+        <th class="ico-col" title="Кут повороту сидіння">Поворот</th>
         <th class="ico-col" title="Датчик присутності оператора">Датчик</th>
-        <th class="ico-col" title="Кронштейн мультифункц. підлокітника">MFAL</th>
+        <th class="ico-col" title="Кронштейн мультифункціонального підлокітника / джойстика (MFAL)">Кроншт.<br><span style="font-weight:400;font-size:9px">джойст.</span></th>
         <th class="sortable" data-sort="seg" onclick="toggleSort('seg')">Сегмент <span class="sort-ind">↕</span></th>
       </tr>
     </thead>
@@ -884,9 +884,9 @@ const BRAND_META = {
 };
 const ALL_BRANDS = ['sears', 'grammer', 'proboss', 'kab'];
 
-const SEG_RANK = { 'Базовий': 1, 'Середній': 2, 'Преміум': 3, 'High-end': 4 };
-const SEG_CLASS = { 'Базовий': 'seg-b', 'Середній': 'seg-m', 'Преміум': 'seg-p', 'High-end': 'seg-h' };
-const SEG_COLORS = { 'Базовий': '#79c0ff', 'Середній': '#56d364', 'Преміум': '#e3b341', 'High-end': '#ff7b72' };
+const SEG_RANK = { 'Базовий': 1, 'Середній': 2, 'Преміум': 3, 'Топ-клас': 4 };
+const SEG_CLASS = { 'Базовий': 'seg-b', 'Середній': 'seg-m', 'Преміум': 'seg-p', 'Топ-клас': 'seg-h' };
+const SEG_COLORS = { 'Базовий': '#79c0ff', 'Середній': '#56d364', 'Преміум': '#e3b341', 'Топ-клас': '#ff7b72' };
 
 const SEATS = (window.SEATS_DATA || []).map(s => ({
   ...s,
@@ -1113,9 +1113,9 @@ function renderCards(list) {
     const opts = [];
     if (isPresent(s.heat))   opts.push(`<span class="sc-opt${s.heat.includes('○') ? ' opt' : ''}">Підігрів ${esc(s.heat)}</span>`);
     if (isPresent(s.vent))   opts.push(`<span class="sc-opt${s.vent.includes('○') ? ' opt' : ''}">Вент. ${esc(s.vent)}</span>`);
-    if (isPresent(s.lumbar)) opts.push(`<span class="sc-opt">Lumbar: ${esc(s.lumbar)}</span>`);
+    if (isPresent(s.lumbar)) opts.push(`<span class="sc-opt">Поперек: ${esc(s.lumbar)}</span>`);
     if (isPresent(s.swivel)) opts.push(`<span class="sc-opt">Поворот: ${esc(s.swivel)}</span>`);
-    if (isPresent(s.mfal))   opts.push(`<span class="sc-opt">MFAL ${esc(s.mfal)}</span>`);
+    if (isPresent(s.mfal))   opts.push(`<span class="sc-opt">Кроншт. джойст. ${esc(s.mfal)}</span>`);
 
     return `
       <div class="seat-card${inCmp ? ' in-cmp' : ''}" id="seat-card-${s.id}">
@@ -1334,18 +1334,18 @@ function cmpRender() {
     { lbl: 'Підвіска',     val: s => s.suspText + (s.suspNote ? ' (' + s.suspNote + ')' : '') },
     { lbl: 'Хід, мм',      val: s => s.stroke, numKey: '_numStroke' },
     { lbl: 'Вага, кг',     val: s => s.weight, numKey: '_numWeight' },
-    { lbl: 'SIP, мм',      val: s => s.sip },
-    { lbl: 'Ширина, мм',   val: s => s.width,  numKey: '_numWidth' },
-    { lbl: 'Слайд, мм',    val: s => s.slide,  numKey: '_numSlide' },
-    { lbl: 'Висота, мм',   val: s => s.height, numKey: '_numHeight' },
-    { lbl: 'Підігрів',     val: s => s.heat,   feat: true },
-    { lbl: 'Вентиляція',   val: s => s.vent,   feat: true },
-    { lbl: 'Lumbar',       val: s => s.lumbar, feat: true },
-    { lbl: 'Підлокітники', val: s => s.arm,    feat: true },
-    { lbl: 'Підголівник',  val: s => s.head,   feat: true },
-    { lbl: 'Поворот',      val: s => s.swivel, feat: true },
-    { lbl: 'Датчик',       val: s => s.sensor, feat: true },
-    { lbl: 'MFAL',         val: s => s.mfal,   feat: true },
+    { lbl: 'Точка SIP, мм',         val: s => s.sip },
+    { lbl: 'Ширина, мм',            val: s => s.width,  numKey: '_numWidth' },
+    { lbl: 'Поздовж. хід, мм',      val: s => s.slide,  numKey: '_numSlide' },
+    { lbl: 'Висота, мм',            val: s => s.height, numKey: '_numHeight' },
+    { lbl: 'Підігрів',              val: s => s.heat,   feat: true },
+    { lbl: 'Вентиляція',            val: s => s.vent,   feat: true },
+    { lbl: 'Поперекова підтримка',  val: s => s.lumbar, feat: true },
+    { lbl: 'Підлокітники',          val: s => s.arm,    feat: true },
+    { lbl: 'Підголівник',           val: s => s.head,   feat: true },
+    { lbl: 'Поворот',               val: s => s.swivel, feat: true },
+    { lbl: 'Датчик присутності',    val: s => s.sensor, feat: true },
+    { lbl: 'Кронштейн джойстика',   val: s => s.mfal,   feat: true },
     { lbl: 'Сегмент',      val: s => s.seg, render: s => `<span class="seg ${SEG_CLASS[s.seg] || 'seg-m'}">${esc(s.seg)}</span>` }
   ];
 
@@ -1463,7 +1463,7 @@ function altCardHtml(s, ref, isRef, pct) {
     { lbl: 'Хід',        val: !isNaN(s._numStroke) ? s._numStroke + ' мм' : '—', same: !isNaN(s._numStroke) && !isNaN(ref._numStroke) && Math.abs(s._numStroke - ref._numStroke) <= 15 },
     { lbl: 'Підігрів',   val: s.heat,   same: s._hasHeat === ref._hasHeat },
     { lbl: 'Вентиляція', val: s.vent,   same: s._hasVent === ref._hasVent },
-    { lbl: 'Lumbar',     val: s.lumbar, same: s._hasLumbar === ref._hasLumbar },
+    { lbl: 'Поперек',    val: s.lumbar, same: s._hasLumbar === ref._hasLumbar },
     { lbl: 'Сегмент',    val: s.seg,    same: s.seg === ref.seg }
   ];
 
@@ -1561,15 +1561,15 @@ function jumpToSeat(id, closeModals) {
 /* ================================================================
    SELECTION MATRIX (WITH COLLISION REPULSION & INSPECTOR)
    ================================================================ */
-const MX_SEG_BASE = { 'Базовий': 1.6, 'Середній': 4.1, 'Преміум': 6.6, 'High-end': 8.6 };
-const MX_SEG_R    = { 'Базовий': 8,   'Середній': 10,  'Преміум': 12.5, 'High-end': 15 };
+const MX_SEG_BASE = { 'Базовий': 1.6, 'Середній': 4.1, 'Преміум': 6.6, 'Топ-клас': 8.6 };
+const MX_SEG_R    = { 'Базовий': 8,   'Середній': 10,  'Преміум': 12.5, 'Топ-клас': 15 };
 const mxBrandVis  = { sears: true, grammer: true, proboss: true, kab: true };
 const mxSuspVis   = { mech: true, air: true };
 let mxPoints = [];
 let mxSelectedId = null;
 
 function mxCalcX(s) {
-  const txt = (s.suspText + ' ' + s.suspNote).toLowerCase();
+  const txt = (s.suspText + ' ' + s.suspNote + ' ' + s.search).toLowerCase();
   const stroke = isNaN(s._numStroke) ? 0 : s._numStroke;
   let base;
   if (s.susp === 'mech') {
@@ -1577,12 +1577,12 @@ function mxCalcX(s) {
     if (stroke >= 100) base += 0.45;
     if (stroke >= 125) base += 0.45;
   } else {
-    if (txt.includes('activevrs')) base = 8.6;
-    else if (txt.includes('vis'))  base = 7.6;
-    else if (txt.includes('extra')) base = 8.0;
+    if (txt.includes('activevrs') || txt.includes('активна')) base = 8.6;
+    else if (txt.includes('vis') || txt.includes('наднизькочаст')) base = 7.6;
+    else if (txt.includes('extra') || txt.includes('широка')) base = 8.0;
     else if (txt.includes('ecds') || txt.includes('acu') || txt.includes('прогр.')) base = 7.2;
-    else if (txt.includes('dds'))  base = 6.2;
-    else if (txt.includes('lnf'))  base = 5.1;
+    else if (txt.includes('dds') || txt.includes('динам.')) base = 6.2;
+    else if (txt.includes('lnf') || txt.includes('низькочаст')) base = 5.1;
     else if (stroke > 0 && stroke < 110) base = 3.6;
     else base = 4.6;
     if (stroke >= 150) base += 0.45;
@@ -1596,9 +1596,9 @@ function mxCalcY(s) {
   if (s._hasHeat) base += 0.35;
   if (s._hasVent) base += 0.55;
   if (s._hasLumbar) base += 0.25;
-  const txt = (s.suspText + ' ' + s.suspNote).toLowerCase();
-  if (txt.includes('activevrs') || txt.includes('ecds') || txt.includes('acu')) base += 0.3;
-  else if (txt.includes('dds') || txt.includes('vis')) base += 0.2;
+  const txt = (s.suspText + ' ' + s.suspNote + ' ' + s.search).toLowerCase();
+  if (txt.includes('activevrs') || txt.includes('ecds') || txt.includes('acu') || txt.includes('активна')) base += 0.3;
+  else if (txt.includes('dds') || txt.includes('vis') || txt.includes('динам.')) base += 0.2;
   return Math.min(9.6, Math.max(0.6, base));
 }
 
@@ -1784,7 +1784,7 @@ function mxShowTip(e, s, bm) {
     <div class="mxt-row"><span class="mxt-lbl">Хід</span><span class="mxt-val">${esc(s.stroke)} мм</span></div>
     <div class="mxt-row"><span class="mxt-lbl">Ширина</span><span class="mxt-val">${esc(s.width)} мм</span></div>
     <div class="mxt-row"><span class="mxt-lbl">Підігрів / Вент.</span><span class="mxt-val">${esc(s.heat)} / ${esc(s.vent)}</span></div>
-    <div class="mxt-row"><span class="mxt-lbl">Lumbar</span><span class="mxt-val">${esc(s.lumbar)}</span></div>
+    <div class="mxt-row"><span class="mxt-lbl">Поперек</span><span class="mxt-val">${esc(s.lumbar)}</span></div>
     <div style="margin-top:6px"><span class="seg ${SEG_CLASS[s.seg] || 'seg-m'}" style="color:${segCol}">${esc(s.seg)}</span></div>
   `;
   mxMoveTip(e);
@@ -1833,18 +1833,18 @@ function exportCSV() {
     ['Підвіска', s => s.suspText + (s.suspNote ? ' (' + s.suspNote + ')' : '')],
     ['Хід (мм)', s => s.stroke],
     ['Вага (кг)', s => s.weight],
-    ['SIP (мм)', s => s.sip],
+    ['Точка SIP (мм)', s => s.sip],
     ['Ширина (мм)', s => s.width],
-    ['Слайд (мм)', s => s.slide],
+    ['Поздовж. хід (мм)', s => s.slide],
     ['Висота (мм)', s => s.height],
     ['Підігрів', s => s.heat],
     ['Вентиляція', s => s.vent],
-    ['Lumbar', s => s.lumbar],
+    ['Поперекова підтримка', s => s.lumbar],
     ['Підлокітники', s => s.arm],
     ['Підголівник', s => s.head],
     ['Поворот', s => s.swivel],
-    ['Датчик', s => s.sensor],
-    ['MFAL', s => s.mfal],
+    ['Датчик присутності', s => s.sensor],
+    ['Кронштейн джойстика', s => s.mfal],
     ['Сегмент', s => s.seg]
   ];
   const csvEsc = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
