@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0A0A12">
-<title>Зведена таблиця сидінь с/г техніки — SEARS · Grammer · PROBOSS · KAB</title>
+<title>Зведена таблиця сидінь с/г техніки — SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind.</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +38,8 @@
   --grammer: #EC4899;
   --proboss: #A78BFA;
   --kab:     #60A5FA;
+  --isri:    #F59E0B;
+  --seatind: #34D399;
 
   /* Status colours */
   --yes:     #22D3EE;
@@ -180,6 +182,8 @@ body{
 .leg-grammer{background:rgba(236,72,153,.12);color:var(--grammer);border:1px solid rgba(236,72,153,.32)}
 .leg-proboss{background:rgba(167,139,250,.14);color:var(--proboss);border:1px solid rgba(167,139,250,.35)}
 .leg-kab    {background:rgba(96,165,250,.12);color:var(--kab);    border:1px solid rgba(96,165,250,.32)}
+.leg-isri   {background:rgba(245,158,11,.14);color:var(--isri);   border:1px solid rgba(245,158,11,.36)}
+.leg-seatind{background:rgba(52,211,153,.14);color:var(--seatind);border:1px solid rgba(52,211,153,.36)}
 .leg-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;box-shadow:0 0 8px currentColor}
 
 /* Action buttons */
@@ -257,6 +261,8 @@ body{
 .btn.b-grammer.active{background:rgba(236,72,153,.20);border-color:var(--grammer);color:var(--grammer);box-shadow:0 0 12px rgba(236,72,153,.28)}
 .btn.b-proboss.active{background:rgba(167,139,250,.22);border-color:var(--proboss);color:var(--proboss);box-shadow:0 0 12px rgba(124,58,237,.32)}
 .btn.b-kab.active    {background:rgba(96,165,250,.20);border-color:var(--kab);color:var(--kab);box-shadow:0 0 12px rgba(96,165,250,.28)}
+.btn.b-isri.active   {background:rgba(245,158,11,.20);border-color:var(--isri);color:var(--isri);box-shadow:0 0 12px rgba(245,158,11,.30)}
+.btn.b-seatind.active{background:rgba(52,211,153,.20);border-color:var(--seatind);color:var(--seatind);box-shadow:0 0 12px rgba(52,211,153,.30)}
 
 .search-wrap{position:relative;display:inline-flex;align-items:center}
 .search-box{
@@ -323,7 +329,7 @@ table.main-table{
 
 /* Exact 21 columns matching thead & tbody */
 col.c-act    {width:58px}
-col.c-brand  {width:76px}
+col.c-brand  {width:92px}
 col.c-model  {width:155px}
 col.c-pn     {width:98px}
 col.c-class  {width:56px}
@@ -374,7 +380,7 @@ th.sort-active .sort-ind{opacity:1;color:var(--n-cyan)}
 table.main-table th.st-1, table.main-table td.st-1{position:sticky;left:0;z-index:10}
 table.main-table th.st-2, table.main-table td.st-2{position:sticky;left:58px;z-index:10}
 table.main-table th.st-3, table.main-table td.st-3{
-  position:sticky;left:134px;z-index:10;
+  position:sticky;left:150px;z-index:10;
   box-shadow:6px 0 16px rgba(0,0,0,.55);
 }
 table.main-table thead th.st-1,
@@ -419,6 +425,8 @@ tr.section-sep.s-sears   td{border-left:3px solid var(--sears);color:#A5F3FC}
 tr.section-sep.s-grammer td{border-left:3px solid var(--grammer);color:#FBCFE8}
 tr.section-sep.s-proboss td{border-left:3px solid var(--proboss);color:#DDD6FE}
 tr.section-sep.s-kab     td{border-left:3px solid var(--kab);color:#BFDBFE}
+tr.section-sep.s-isri    td{border-left:3px solid var(--isri);color:#FDE68A}
+tr.section-sep.s-seatind td{border-left:3px solid var(--seatind);color:#A7F3D0}
 
 /* Cell typography & badges */
 .act-cell{display:flex;gap:4px;justify-content:center;align-items:center}
@@ -440,6 +448,8 @@ tr.section-sep.s-kab     td{border-left:3px solid var(--kab);color:#BFDBFE}
 .bb-grammer{background:rgba(236,72,153,.12);color:var(--grammer);border:1px solid rgba(236,72,153,.32)}
 .bb-proboss{background:rgba(167,139,250,.14);color:var(--proboss);border:1px solid rgba(167,139,250,.35)}
 .bb-kab    {background:rgba(96,165,250,.12);color:var(--kab);    border:1px solid rgba(96,165,250,.32)}
+.bb-isri   {background:rgba(245,158,11,.14);color:var(--isri);   border:1px solid rgba(245,158,11,.36)}
+.bb-seatind{background:rgba(52,211,153,.14);color:var(--seatind);border:1px solid rgba(52,211,153,.36)}
 
 .model-name{display:block;font-weight:700;color:var(--text);font-size:12.5px;line-height:1.25}
 .pn{font-family:var(--font-mono);font-size:10.5px;color:var(--text-muted)}
@@ -605,7 +615,7 @@ table.ct tr.diff td{background:rgba(124,58,237,.08)}
 table.ct tr.diff td.lbl{color:var(--text)}
 .pn-small{display:inline-block;font-family:var(--font-mono);font-size:10.5px;color:var(--text-muted);margin-bottom:4px}
 .ct-rm{
-  margin-top:4px;padding:3px 8px;border-radius:6px;font-size:10.5px;
+  margin-top:4px;padding:3px 8px;border-radius:6px;font-size:10.5px;white-space:nowrap;
   border:1px solid var(--border-hi);background:var(--bg);color:var(--text-muted);cursor:pointer;
 }
 .ct-rm:hover{color:var(--danger);border-color:var(--danger)}
@@ -775,7 +785,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
 
 <header class="page-header">
   <div class="header-kicker">
-    <span>КАТАЛОГ СИДІНЬ С/Г ТЕХНІКИ · 4 БРЕНДИ · УКР</span>
+    <span>КАТАЛОГ СИДІНЬ С/Г ТЕХНІКИ · 6 БРЕНДІВ · УКР</span>
     <span class="kicker-right">
       <span class="swatch-strip" aria-hidden="true">
         <span class="swatch-pill" style="background:#0A0A12"></span>
@@ -783,7 +793,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <span class="swatch-pill" style="background:#EC4899"></span>
         <span class="swatch-pill" style="background:#22D3EE"></span>
       </span>
-      <span id="kickerCount">117 / 117</span>
+      <span id="kickerCount">140 / 140</span>
     </span>
   </div>
 
@@ -791,7 +801,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
     <div class="title-wrap">
       <div class="page-title">
         <span>Зведена таблиця сидінь</span>
-        <span class="neon-accent">SEARS · Grammer · PROBOSS · KAB</span>
+        <span class="neon-accent">SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind.</span>
       </div>
       <div class="page-sub">ОФІЦІЙНІ КАТАЛОГИ · ПОРІВНЯННЯ · ПІДБІР АНАЛОГІВ · МАТРИЦЯ ВИБОРУ</div>
     </div>
@@ -802,6 +812,8 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <span class="leg leg-grammer"><span class="leg-dot" style="background:var(--grammer)"></span>Grammer</span>
         <span class="leg leg-proboss"><span class="leg-dot" style="background:var(--proboss)"></span>PROBOSS</span>
         <span class="leg leg-kab"><span class="leg-dot" style="background:var(--kab)"></span>KAB</span>
+        <span class="leg leg-isri"><span class="leg-dot" style="background:var(--isri)"></span>ISRI</span>
+        <span class="leg leg-seatind"><span class="leg-dot" style="background:var(--seatind)"></span>SEAT Ind.</span>
       </div>
       <button class="action-btn primary" onclick="mxOpen()" title="Відкрити інтерактивну матрицю вибору">▦ Матриця</button>
       <button class="action-btn" onclick="exportCSV()" title="Завантажити відфільтровану таблицю у CSV для Excel">⬇ CSV</button>
@@ -816,6 +828,8 @@ table.ct tr.diff td.lbl{color:var(--text)}
       <button class="btn b-grammer" data-val="grammer" onclick="setFilter('brand','grammer',this)">Grammer</button>
       <button class="btn b-proboss" data-val="proboss" onclick="setFilter('brand','proboss',this)">PROBOSS</button>
       <button class="btn b-kab" data-val="kab" onclick="setFilter('brand','kab',this)">KAB</button>
+      <button class="btn b-isri" data-val="isri" onclick="setFilter('brand','isri',this)">ISRI</button>
+      <button class="btn b-seatind" data-val="seatind" onclick="setFilter('brand','seatind',this)">SEAT Ind.</button>
     </div>
 
     <div class="ctrl-group" id="grpClass">
@@ -866,6 +880,8 @@ table.ct tr.diff td.lbl{color:var(--text)}
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--grammer)"></span>Grammer: <span class="stat-num" id="cntGrammer">0</span></div>
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--proboss)"></span>PROBOSS: <span class="stat-num" id="cntProboss">0</span></div>
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--kab)"></span>KAB: <span class="stat-num" id="cntKab">0</span></div>
+  <div class="stat-item"><span class="stat-brand-dot" style="background:var(--isri)"></span>ISRI: <span class="stat-num" id="cntIsri">0</span></div>
+  <div class="stat-item"><span class="stat-brand-dot" style="background:var(--seatind)"></span>SEAT Ind.: <span class="stat-num" id="cntSeatind">0</span></div>
   <div class="stat-item" style="margin-left:auto;font-size:10.5px">
     <span style="color:var(--yes)">✔</span> стандарт &nbsp;·&nbsp; <span style="color:var(--opt)">○</span> опція &nbsp;·&nbsp; <span style="color:var(--no)">—</span> відсутнє
   </div>
@@ -933,7 +949,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
 
 <!-- ── BOTTOM COMPARE BAR ── -->
 <div id="cmpBar">
-  <div class="cmp-bar-count"><b id="cmpN">0</b> / 4</div>
+  <div class="cmp-bar-count"><b id="cmpN">0</b> / 6</div>
   <div class="cmp-chips" id="cmpChips"></div>
   <button class="cmp-btn clear" onclick="cmpClear()">Очистити</button>
   <button class="cmp-btn go" id="cmpGo" onclick="cmpOpen()" disabled>⚖ Порівняти</button>
@@ -989,6 +1005,8 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <button class="mx-pill" style="background:var(--grammer)" onclick="mxToggleBrand(this,'grammer')">Grammer</button>
         <button class="mx-pill" style="background:var(--proboss)" onclick="mxToggleBrand(this,'proboss')">PROBOSS</button>
         <button class="mx-pill" style="background:var(--kab)" onclick="mxToggleBrand(this,'kab')">KAB</button>
+        <button class="mx-pill" style="background:var(--isri)" onclick="mxToggleBrand(this,'isri')">ISRI</button>
+        <button class="mx-pill" style="background:var(--seatind)" onclick="mxToggleBrand(this,'seatind')">SEAT Ind.</button>
         <span style="font-size:11px;color:var(--text-muted);margin-left:6px">Підвіска:</span>
         <button class="mx-pill" style="background:#94A3B8" onclick="mxToggleSusp(this,'mech')">Мех.</button>
         <button class="mx-pill" style="background:#22D3EE" onclick="mxToggleSusp(this,'air')">Пневм.</button>
@@ -1000,6 +1018,8 @@ table.ct tr.diff td.lbl{color:var(--text)}
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--grammer)"></span>Grammer</span>
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--proboss)"></span>PROBOSS</span>
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--kab)"></span>KAB Seating</span>
+      <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--isri)"></span>ISRI</span>
+      <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--seatind)"></span>SEAT Industries</span>
       <span style="margin-left:8px">● розмір = сегмент · пунктир = механічна підвіска · клік по точці для дій</span>
     </div>
     <div class="mx-chart-area" id="mxChartArea">
@@ -1022,12 +1042,14 @@ table.ct tr.diff td.lbl{color:var(--text)}
    CONSTANTS & HELPERS
    ================================================================ */
 const BRAND_META = {
-  sears:   { name: 'SEARS',   full: 'SEARS Seating', color: '#22D3EE', badge: 'bb-sears',   letter: 'S', sep: 's-sears' },
-  grammer: { name: 'Grammer', full: 'Grammer',       color: '#EC4899', badge: 'bb-grammer', letter: 'G', sep: 's-grammer' },
-  proboss: { name: 'PROBOSS', full: 'PROBOSS',       color: '#A78BFA', badge: 'bb-proboss', letter: 'P', sep: 's-proboss' },
-  kab:     { name: 'KAB',     full: 'KAB Seating',   color: '#60A5FA', badge: 'bb-kab',     letter: 'K', sep: 's-kab' }
+  sears:   { name: 'SEARS',     full: 'SEARS Seating',   color: '#22D3EE', badge: 'bb-sears',   letter: 'S',  sep: 's-sears' },
+  grammer: { name: 'Grammer',   full: 'Grammer',         color: '#EC4899', badge: 'bb-grammer', letter: 'G',  sep: 's-grammer' },
+  proboss: { name: 'PROBOSS',   full: 'PROBOSS',         color: '#A78BFA', badge: 'bb-proboss', letter: 'P',  sep: 's-proboss' },
+  kab:     { name: 'KAB',       full: 'KAB Seating',     color: '#60A5FA', badge: 'bb-kab',     letter: 'K',  sep: 's-kab' },
+  isri:    { name: 'ISRI',      full: 'ISRINGHAUSEN',    color: '#F59E0B', badge: 'bb-isri',    letter: 'I',  sep: 's-isri' },
+  seatind: { name: 'SEAT Ind.', full: 'SEAT Industries', color: '#34D399', badge: 'bb-seatind', letter: 'SI', sep: 's-seatind' }
 };
-const ALL_BRANDS = ['sears', 'grammer', 'proboss', 'kab'];
+const ALL_BRANDS = ['sears', 'grammer', 'proboss', 'kab', 'isri', 'seatind'];
 
 const SEG_RANK = { 'Базовий': 1, 'Середній': 2, 'Преміум': 3, 'Топ-клас': 4 };
 const SEG_CLASS = { 'Базовий': 'seg-b', 'Середній': 'seg-m', 'Преміум': 'seg-p', 'Топ-клас': 'seg-h' };
@@ -1153,12 +1175,14 @@ function renderAll() {
 }
 
 function updateStats(list) {
-  let s = 0, g = 0, p = 0, k = 0;
+  let s = 0, g = 0, p = 0, k = 0, i = 0, si = 0;
   for (const item of list) {
     if (item.brand === 'sears') s++;
     else if (item.brand === 'grammer') g++;
     else if (item.brand === 'proboss') p++;
     else if (item.brand === 'kab') k++;
+    else if (item.brand === 'isri') i++;
+    else if (item.brand === 'seatind') si++;
   }
   document.getElementById('visCount').textContent   = list.length;
   document.getElementById('totalCount').textContent = SEATS.length;
@@ -1166,6 +1190,8 @@ function updateStats(list) {
   document.getElementById('cntGrammer').textContent = g;
   document.getElementById('cntProboss').textContent = p;
   document.getElementById('cntKab').textContent     = k;
+  document.getElementById('cntIsri').textContent    = i;
+  document.getElementById('cntSeatind').textContent = si;
   const kc = document.getElementById('kickerCount'); if (kc) kc.textContent = list.length + ' / ' + SEATS.length;
 }
 
@@ -1377,8 +1403,8 @@ function toggleCmp(id) {
   if (idx > -1) {
     state.cmpIds.splice(idx, 1);
   } else {
-    if (state.cmpIds.length >= 4) {
-      showToast('Максимум 4 моделі у порівнянні');
+    if (state.cmpIds.length >= 6) {
+      showToast('Максимум 6 моделей у порівнянні');
       return;
     }
     state.cmpIds.push(id);
@@ -1459,7 +1485,7 @@ function copyShareLink() {
 }
 
 function cmpOpen() {
-  if (state.cmpIds.length < 2) { showToast('Оберіть 2–4 моделі для порівняння'); return; }
+  if (state.cmpIds.length < 2) { showToast('Оберіть 2–6 моделей для порівняння'); return; }
   document.getElementById('cmpOvl').classList.add('show');
   document.body.style.overflow = 'hidden';
   cmpRender();
@@ -1676,7 +1702,7 @@ function findAlt(id) {
 }
 
 function compareAltGroup() {
-  state.cmpIds = currentAltIds.slice(0, 4);
+  state.cmpIds = currentAltIds.slice(0, 6);
   syncCmpUI();
   altClose();
   cmpOpen();
@@ -1709,7 +1735,7 @@ function jumpToSeat(id, closeModals) {
    ================================================================ */
 const MX_SEG_BASE = { 'Базовий': 1.6, 'Середній': 4.1, 'Преміум': 6.6, 'Топ-клас': 8.6 };
 const MX_SEG_R    = { 'Базовий': 8,   'Середній': 10,  'Преміум': 12.5, 'Топ-клас': 15 };
-const mxBrandVis  = { sears: true, grammer: true, proboss: true, kab: true };
+const mxBrandVis  = { sears: true, grammer: true, proboss: true, kab: true, isri: true, seatind: true };
 const mxSuspVis   = { mech: true, air: true };
 let mxPoints = [];
 let mxSelectedId = null;
@@ -2039,7 +2065,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams(window.location.search);
     const cmpParam = params.get('cmp');
     if (cmpParam) {
-      const ids = cmpParam.split(',').map(Number).filter(id => SEAT_BY_ID.has(id)).slice(0, 4);
+      const ids = cmpParam.split(',').map(Number).filter(id => SEAT_BY_ID.has(id)).slice(0, 6);
       if (ids.length) {
         state.cmpIds = ids;
         syncCmpUI();
