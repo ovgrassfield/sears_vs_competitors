@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="52%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A0A12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded dark obsidian tile -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#0A0A12"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#glow)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="14.5" fill="none" stroke="url(#neonGrad)" stroke-width="2.5"/>
+
+  <!-- Ergonomic suspension seat silhouette -->
+  <path d="M21 15 C21 12.8 22.8 11 25 11 L28 11 C30.2 11 32 12.8 32 15 L32 33 L45 33 C47.8 33 50 35.2 50 38 C50 40.8 47.8 43 45 43 L25 43 C22.2 43 20 40.8 20 38 L21 15 Z"
+        fill="url(#neonGrad)"/>
+
+  <!-- Suspension scissor / air base -->
+  <path d="M24 47 L44 47 M27 52 L41 52 M30 43 L38 52 M38 43 L30 52"
+        stroke="#22D3EE" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
