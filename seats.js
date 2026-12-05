@@ -676,7 +676,7 @@ window.SEATS_DATA = [
     "swivel": "±20°",
     "sensor": "○",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "sears d3030 sa26467.400 swivel компактна пневм. + fore/aft isolator преміум tilt-up + висота — ○ —"
   },
   {
@@ -710,7 +710,7 @@ window.SEATS_DATA = [
     "swivel": "—",
     "sensor": "✔",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "sears 3045 sa24119.400 lnf lnf air + fore/aft isolator преміум tilt-up + висота — ✔ —"
   },
   {
@@ -744,7 +744,7 @@ window.SEATS_DATA = [
     "swivel": "±20°",
     "sensor": "✔",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "sears 3045 sa24117.400 swivel lnf air + fore/aft isolator преміум tilt-up + висота — ✔ —"
   },
   {
@@ -778,7 +778,7 @@ window.SEATS_DATA = [
     "swivel": "±20°",
     "sensor": "✔",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "sears d3045 sa24118.400 auto lnf air + fore/aft isolator преміум tilt-up + висота — ✔ —"
   },
   {
@@ -914,7 +914,7 @@ window.SEATS_DATA = [
     "swivel": "±24°",
     "sensor": "✔",
     "mfal": "○",
-    "seg": "Топ-клас",
+    "seg": "Преміум",
     "search": "sears d5575 sa30581.400 lnf air adj.shock + fore/aft isolator high-end повністю + кронш. — ✔ ○"
   },
   {
@@ -1220,7 +1220,7 @@ window.SEATS_DATA = [
     "swivel": "±24°",
     "sensor": "✔",
     "mfal": "○",
-    "seg": "Топ-клас",
+    "seg": "Преміум",
     "search": "sears d8575 sa34385.400 harvester high backrest lnf air adj.shock + fore/aft isolator high-end повністю + кронш. ✔ регул. ✔ ○"
   },
   {
@@ -1492,7 +1492,7 @@ window.SEATS_DATA = [
     "swivel": "22,5° л/п",
     "sensor": "✔ датчик",
     "mfal": "○",
-    "seg": "Середній",
+    "seg": "Преміум",
     "search": "grammer maximo xt2 evolution dynamic professional dualmotion lnf lnf air ручне нал. ваги + регул. дем. середній тканина + нах. ✔ dualmotion ✔ ops ○"
   },
   {
@@ -1730,7 +1730,7 @@ window.SEATS_DATA = [
     "swivel": "±20°",
     "sensor": "○",
     "mfal": "○",
-    "seg": "Середній",
+    "seg": "Преміум",
     "search": "grammer maximo dynamic 1288545 msg95al dds lnf pneum lumbar lnf air + dds авт. вага, 20° адаптер середній 80×380 вис.+нах. — ○ ○"
   },
   {
@@ -4110,7 +4110,7 @@ window.SEATS_DATA = [
     "swivel": "○ опція",
     "sensor": "✔ датчик",
     "mfal": "—",
-    "seg": "Середній",
+    "seg": "Преміум",
     "search": "isri isringhausen ti comfort agr lnf air msr lumbar ops textile 2-stage heating"
   },
   {
@@ -4144,7 +4144,7 @@ window.SEATS_DATA = [
     "swivel": "○ опція",
     "sensor": "✔ датчик",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Топ-клас",
     "search": "isri isringhausen ti premium agr lnf air cross suspension climate ventilation lumbar side bolster ops"
   },
   {
@@ -4246,7 +4246,7 @@ window.SEATS_DATA = [
     "swivel": "—",
     "sensor": "○",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "seat industries seatind ama hybrid hybrid hybrid air mechanical lumbar heater armrests headrest"
   },
   {
@@ -4280,7 +4280,7 @@ window.SEATS_DATA = [
     "swivel": "—",
     "sensor": "○",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "seat industries seatind ama teknico evolution teknico-evo teknico evolution air mechanical heater lumbar armrests"
   },
   {
@@ -4314,7 +4314,7 @@ window.SEATS_DATA = [
     "swivel": "—",
     "sensor": "✔ датчик",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "seat industries seatind ama teknico g teknico-g teknico g air mechanical lumbar headrest microswitch sky cover"
   },
   {
@@ -4348,7 +4348,7 @@ window.SEATS_DATA = [
     "swivel": "—",
     "sensor": "○",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "seat industries seatind ama teknico g alto teknico-g-alto teknico g alto high backrest lumbar"
   },
   {
@@ -4892,7 +4892,7 @@ window.SEATS_DATA = [
     "swivel": "○",
     "sensor": "○",
     "mfal": "—",
-    "seg": "Преміум",
+    "seg": "Середній",
     "search": "pilot seating trimact lowback deluxe p155/ea160dlf trimact deluxe air 12v 24v isolator lateral"
   },
   {
