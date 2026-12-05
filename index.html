@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0A0A12">
-<title>Зведена таблиця сидінь с/г техніки — SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind. · PILOT</title>
+<title>Зведена таблиця сидінь с/г техніки — SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind. · PILOT · John Deere</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +41,7 @@
   --isri:    #F59E0B;
   --seatind: #34D399;
   --pilot:   #A3E635;
+  --jd:      #22C55E;
 
   /* Status colours */
   --yes:     #22D3EE;
@@ -186,6 +187,7 @@ body{
 .leg-isri   {background:rgba(245,158,11,.14);color:var(--isri);   border:1px solid rgba(245,158,11,.36)}
 .leg-seatind{background:rgba(52,211,153,.14);color:var(--seatind);border:1px solid rgba(52,211,153,.36)}
 .leg-pilot  {background:rgba(163,230,53,.14);color:var(--pilot);  border:1px solid rgba(163,230,53,.36)}
+.leg-jd     {background:rgba(34,197,94,.14); color:var(--jd);     border:1px solid rgba(34,197,94,.38)}
 .leg-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;box-shadow:0 0 8px currentColor}
 
 /* Action buttons */
@@ -266,6 +268,7 @@ body{
 .btn.b-isri.active   {background:rgba(245,158,11,.20);border-color:var(--isri);color:var(--isri);box-shadow:0 0 12px rgba(245,158,11,.30)}
 .btn.b-seatind.active{background:rgba(52,211,153,.20);border-color:var(--seatind);color:var(--seatind);box-shadow:0 0 12px rgba(52,211,153,.30)}
 .btn.b-pilot.active  {background:rgba(163,230,53,.20);border-color:var(--pilot);color:var(--pilot);box-shadow:0 0 12px rgba(163,230,53,.30)}
+.btn.b-jd.active     {background:rgba(34,197,94,.20);border-color:var(--jd);color:var(--jd);box-shadow:0 0 12px rgba(34,197,94,.32)}
 
 .search-wrap{position:relative;display:inline-flex;align-items:center}
 .search-box{
@@ -431,6 +434,7 @@ tr.section-sep.s-kab     td{border-left:3px solid var(--kab);color:#BFDBFE}
 tr.section-sep.s-isri    td{border-left:3px solid var(--isri);color:#FDE68A}
 tr.section-sep.s-seatind td{border-left:3px solid var(--seatind);color:#A7F3D0}
 tr.section-sep.s-pilot   td{border-left:3px solid var(--pilot);color:#D9F99D}
+tr.section-sep.s-jd      td{border-left:3px solid var(--jd);color:#86EFAC}
 
 /* Cell typography & badges */
 .act-cell{display:flex;gap:4px;justify-content:center;align-items:center}
@@ -455,6 +459,7 @@ tr.section-sep.s-pilot   td{border-left:3px solid var(--pilot);color:#D9F99D}
 .bb-isri   {background:rgba(245,158,11,.14);color:var(--isri);   border:1px solid rgba(245,158,11,.36)}
 .bb-seatind{background:rgba(52,211,153,.14);color:var(--seatind);border:1px solid rgba(52,211,153,.36)}
 .bb-pilot  {background:rgba(163,230,53,.14);color:var(--pilot);  border:1px solid rgba(163,230,53,.36)}
+.bb-jd     {background:rgba(34,197,94,.14); color:var(--jd);     border:1px solid rgba(34,197,94,.38)}
 
 .model-name{display:block;font-weight:700;color:var(--text);font-size:12.5px;line-height:1.25}
 .pn{font-family:var(--font-mono);font-size:10.5px;color:var(--text-muted)}
@@ -790,7 +795,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
 
 <header class="page-header">
   <div class="header-kicker">
-    <span>КАТАЛОГ СИДІНЬ С/Г ТЕХНІКИ · 7 БРЕНДІВ · УКР</span>
+    <span>КАТАЛОГ СИДІНЬ С/Г ТЕХНІКИ · 8 БРЕНДІВ · УКР</span>
     <span class="kicker-right">
       <span class="swatch-strip" aria-hidden="true">
         <span class="swatch-pill" style="background:#0A0A12"></span>
@@ -798,7 +803,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <span class="swatch-pill" style="background:#EC4899"></span>
         <span class="swatch-pill" style="background:#22D3EE"></span>
       </span>
-      <span id="kickerCount">160 / 160</span>
+      <span id="kickerCount">210 / 210</span>
     </span>
   </div>
 
@@ -806,7 +811,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
     <div class="title-wrap">
       <div class="page-title">
         <span>Зведена таблиця сидінь</span>
-        <span class="neon-accent">SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind. · PILOT</span>
+        <span class="neon-accent">SEARS · Grammer · PROBOSS · KAB · ISRI · SEAT Ind. · PILOT · John Deere</span>
       </div>
       <div class="page-sub">ОФІЦІЙНІ КАТАЛОГИ · ПОРІВНЯННЯ · ПІДБІР АНАЛОГІВ · МАТРИЦЯ ВИБОРУ</div>
     </div>
@@ -820,6 +825,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <span class="leg leg-isri"><span class="leg-dot" style="background:var(--isri)"></span>ISRI</span>
         <span class="leg leg-seatind"><span class="leg-dot" style="background:var(--seatind)"></span>SEAT Ind.</span>
         <span class="leg leg-pilot"><span class="leg-dot" style="background:var(--pilot)"></span>PILOT</span>
+        <span class="leg leg-jd"><span class="leg-dot" style="background:var(--jd)"></span>John Deere</span>
       </div>
       <button class="action-btn primary" onclick="mxOpen()" title="Відкрити інтерактивну матрицю вибору">▦ Матриця</button>
       <button class="action-btn" onclick="exportCSV()" title="Завантажити відфільтровану таблицю у CSV для Excel">⬇ CSV</button>
@@ -837,6 +843,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
       <button class="btn b-isri" data-val="isri" onclick="setFilter('brand','isri',this)">ISRI</button>
       <button class="btn b-seatind" data-val="seatind" onclick="setFilter('brand','seatind',this)">SEAT Ind.</button>
       <button class="btn b-pilot" data-val="pilot" onclick="setFilter('brand','pilot',this)">PILOT</button>
+      <button class="btn b-jd" data-val="jd" onclick="setFilter('brand','jd',this)">John Deere</button>
     </div>
 
     <div class="ctrl-group" id="grpClass">
@@ -890,6 +897,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--isri)"></span>ISRI: <span class="stat-num" id="cntIsri">0</span></div>
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--seatind)"></span>SEAT Ind.: <span class="stat-num" id="cntSeatind">0</span></div>
   <div class="stat-item"><span class="stat-brand-dot" style="background:var(--pilot)"></span>PILOT: <span class="stat-num" id="cntPilot">0</span></div>
+  <div class="stat-item"><span class="stat-brand-dot" style="background:var(--jd)"></span>John Deere: <span class="stat-num" id="cntJd">0</span></div>
   <div class="stat-item" style="margin-left:auto;font-size:10.5px">
     <span style="color:var(--yes)">✔</span> стандарт &nbsp;·&nbsp; <span style="color:var(--opt)">○</span> опція &nbsp;·&nbsp; <span style="color:var(--no)">—</span> відсутнє
   </div>
@@ -957,7 +965,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
 
 <!-- ── BOTTOM COMPARE BAR ── -->
 <div id="cmpBar">
-  <div class="cmp-bar-count"><b id="cmpN">0</b> / 7</div>
+  <div class="cmp-bar-count"><b id="cmpN">0</b> / 8</div>
   <div class="cmp-chips" id="cmpChips"></div>
   <button class="cmp-btn clear" onclick="cmpClear()">Очистити</button>
   <button class="cmp-btn go" id="cmpGo" onclick="cmpOpen()" disabled>⚖ Порівняти</button>
@@ -1016,6 +1024,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
         <button class="mx-pill" style="background:var(--isri)" onclick="mxToggleBrand(this,'isri')">ISRI</button>
         <button class="mx-pill" style="background:var(--seatind)" onclick="mxToggleBrand(this,'seatind')">SEAT Ind.</button>
         <button class="mx-pill" style="background:var(--pilot)" onclick="mxToggleBrand(this,'pilot')">PILOT</button>
+        <button class="mx-pill" style="background:var(--jd)" onclick="mxToggleBrand(this,'jd')">John Deere</button>
         <span style="font-size:11px;color:var(--text-muted);margin-left:6px">Підвіска:</span>
         <button class="mx-pill" style="background:#94A3B8" onclick="mxToggleSusp(this,'mech')">Мех.</button>
         <button class="mx-pill" style="background:#22D3EE" onclick="mxToggleSusp(this,'air')">Пневм.</button>
@@ -1030,6 +1039,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--isri)"></span>ISRI</span>
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--seatind)"></span>SEAT Industries</span>
       <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--pilot)"></span>PILOT Seating</span>
+      <span class="mx-leg-item"><span class="mx-leg-dot" style="background:var(--jd)"></span>John Deere OEM</span>
       <span style="margin-left:8px">● розмір = сегмент · пунктир = механічна підвіска · клік по точці для дій</span>
     </div>
     <div class="mx-chart-area" id="mxChartArea">
@@ -1058,9 +1068,10 @@ const BRAND_META = {
   kab:     { name: 'KAB',       full: 'KAB Seating',     color: '#60A5FA', badge: 'bb-kab',     letter: 'K',  sep: 's-kab' },
   isri:    { name: 'ISRI',      full: 'ISRINGHAUSEN',    color: '#F59E0B', badge: 'bb-isri',    letter: 'I',  sep: 's-isri' },
   seatind: { name: 'SEAT Ind.', full: 'SEAT Industries', color: '#34D399', badge: 'bb-seatind', letter: 'SI', sep: 's-seatind' },
-  pilot:   { name: 'PILOT',     full: 'PILOT Seating',   color: '#A3E635', badge: 'bb-pilot',   letter: 'PL', sep: 's-pilot' }
+  pilot:   { name: 'PILOT',     full: 'PILOT Seating',   color: '#A3E635', badge: 'bb-pilot',   letter: 'PL', sep: 's-pilot' },
+  jd:      { name: 'John Deere', full: 'John Deere OEM', color: '#22C55E', badge: 'bb-jd',      letter: 'JD', sep: 's-jd' }
 };
-const ALL_BRANDS = ['sears', 'grammer', 'proboss', 'kab', 'isri', 'seatind', 'pilot'];
+const ALL_BRANDS = ['sears', 'grammer', 'proboss', 'kab', 'isri', 'seatind', 'pilot', 'jd'];
 
 const SEG_RANK = { 'Базовий': 1, 'Середній': 2, 'Преміум': 3, 'Топ-клас': 4 };
 const SEG_CLASS = { 'Базовий': 'seg-b', 'Середній': 'seg-m', 'Преміум': 'seg-p', 'Топ-клас': 'seg-h' };
@@ -1186,7 +1197,7 @@ function renderAll() {
 }
 
 function updateStats(list) {
-  let s = 0, g = 0, p = 0, k = 0, i = 0, si = 0, pl = 0;
+  let s = 0, g = 0, p = 0, k = 0, i = 0, si = 0, pl = 0, jd = 0;
   for (const item of list) {
     if (item.brand === 'sears') s++;
     else if (item.brand === 'grammer') g++;
@@ -1195,6 +1206,7 @@ function updateStats(list) {
     else if (item.brand === 'isri') i++;
     else if (item.brand === 'seatind') si++;
     else if (item.brand === 'pilot') pl++;
+    else if (item.brand === 'jd') jd++;
   }
   document.getElementById('visCount').textContent   = list.length;
   document.getElementById('totalCount').textContent = SEATS.length;
@@ -1205,6 +1217,7 @@ function updateStats(list) {
   document.getElementById('cntIsri').textContent    = i;
   document.getElementById('cntSeatind').textContent = si;
   document.getElementById('cntPilot').textContent   = pl;
+  document.getElementById('cntJd').textContent      = jd;
   const kc = document.getElementById('kickerCount'); if (kc) kc.textContent = list.length + ' / ' + SEATS.length;
 }
 
@@ -1416,8 +1429,8 @@ function toggleCmp(id) {
   if (idx > -1) {
     state.cmpIds.splice(idx, 1);
   } else {
-    if (state.cmpIds.length >= 7) {
-      showToast('Максимум 7 моделей у порівнянні');
+    if (state.cmpIds.length >= 8) {
+      showToast('Максимум 8 моделей у порівнянні');
       return;
     }
     state.cmpIds.push(id);
@@ -1498,7 +1511,7 @@ function copyShareLink() {
 }
 
 function cmpOpen() {
-  if (state.cmpIds.length < 2) { showToast('Оберіть 2–7 моделей для порівняння'); return; }
+  if (state.cmpIds.length < 2) { showToast('Оберіть 2–8 моделей для порівняння'); return; }
   document.getElementById('cmpOvl').classList.add('show');
   document.body.style.overflow = 'hidden';
   cmpRender();
@@ -1748,7 +1761,7 @@ function jumpToSeat(id, closeModals) {
    ================================================================ */
 const MX_SEG_BASE = { 'Базовий': 1.6, 'Середній': 4.1, 'Преміум': 6.6, 'Топ-клас': 8.6 };
 const MX_SEG_R    = { 'Базовий': 8,   'Середній': 10,  'Преміум': 12.5, 'Топ-клас': 15 };
-const mxBrandVis  = { sears: true, grammer: true, proboss: true, kab: true, isri: true, seatind: true, pilot: true };
+const mxBrandVis  = { sears: true, grammer: true, proboss: true, kab: true, isri: true, seatind: true, pilot: true, jd: true };
 const mxSuspVis   = { mech: true, air: true };
 let mxPoints = [];
 let mxSelectedId = null;
