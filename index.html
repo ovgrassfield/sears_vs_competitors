@@ -1046,7 +1046,7 @@ table.ct tr.diff td.lbl{color:var(--text)}
 <div id="mxTip"></div>
 <div id="toast"></div>
 
-<script src="seats.js?v=202604"></script>
+<script src="seats.js?v=202605"></script>
 <script>
 /* ================================================================
    CONSTANTS & HELPERS
@@ -1778,13 +1778,17 @@ function mxCalcX(s) {
 
 function mxCalcY(s) {
   let base = MX_SEG_BASE[s.seg] || 3.5;
-  if (s._hasHeat) base += 0.35;
-  if (s._hasVent) base += 0.55;
-  if (s._hasLumbar) base += 0.25;
-  const txt = (s.suspText + ' ' + s.suspNote + ' ' + s.search).toLowerCase();
-  if (txt.includes('activevrs') || txt.includes('ecds') || txt.includes('acu') || txt.includes('активна')) base += 0.3;
-  else if (txt.includes('dds') || txt.includes('vis') || txt.includes('динам.')) base += 0.2;
-  return Math.min(9.6, Math.max(0.6, base));
+  if (s._hasHeat) base += 0.30;
+  if (s._hasVent) base += 0.45;
+  if (s._hasLumbar) base += 0.20;
+  const txt = (s.suspText + ' ' + s.suspNote + ' ' + s.lumbar + ' ' + s.head + ' ' + s.height + ' ' + s.search).toLowerCase();
+  if (txt.includes('activevrs') || txt.includes('ecds') || txt.includes('acu') || txt.includes('активна')) base += 0.25;
+  else if (txt.includes('dds') || txt.includes('vis') || txt.includes('динам.')) base += 0.15;
+  if (txt.includes('бічна')) base += 0.15;
+  if (txt.includes('електро') || txt.includes('can')) base += 0.20;
+  if (txt.includes('масаж') || txt.includes('пам.')) base += 0.35;
+  if (txt.includes('2-кам.') || txt.includes('4-нап.')) base += 0.15;
+  return Math.min(9.8, Math.max(0.6, base));
 }
 
 function mxBuildPoints() {
